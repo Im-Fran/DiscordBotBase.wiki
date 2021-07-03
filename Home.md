@@ -30,6 +30,6 @@ Dependency:
     <groupId>xyz.theprogramsrc</groupId>
     <artifactId>DiscordBotBase</artifactId>
     <version>$VERSION</version>
-    <scope>provided</scope>
+    <scope>compile</scope>
 </dependency>
 ```
