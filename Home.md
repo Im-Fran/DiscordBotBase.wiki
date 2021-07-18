@@ -17,7 +17,7 @@ Repository
 ```
 
 Dependency
-> Replace `VERSION` with the latest version (I recommend you to use the latest RELEASE but feel free to use any of those).
+> Replace `VERSION` with the latest version: ![](https://img.shields.io/badge/dynamic/xml?label=Version&query=%2F%2Fversioning%2Flatest&url=https%3A%2F%2Frepo.theprogramsrc.xyz%2Frepository%2Fmaven-public%2Fcl/franciscosolis%2FDiscordBotBase%2Fmaven-metadata.xml)
 ```xml
 <!-- DiscordBotBase -->
 <dependency>
