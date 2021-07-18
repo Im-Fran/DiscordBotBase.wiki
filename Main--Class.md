@@ -19,6 +19,7 @@ public class Main extends DiscordBot{
         this.init();
     }
 
+    @Override
     public String getVersion(){
         return "1.0-SNAPSHOT";
     }
